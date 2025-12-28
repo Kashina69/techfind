@@ -1,0 +1,64 @@
+# Frontend 
+        NavBar AI Chat About Components Builds ✅
+        Dark Mode In AI Chat❌
+        Get started Sponsore crousel ✅
+        Popular Build ✅
+        Your Build ✅
+        Name ✅
+        Min Max Price ✅
+        Storage ✅
+        Category (Gaming Editing coding office ) ✅
+        Submit button ✅
+        Suggestions ✅
+        Footer ✅
+
+
+# Backend 
+
+Connection ✅
+    DB and Redis Connection ✅
+Redis ✅
+    Get, Store, CRON Job ✅
+Routes
+    Chat✅
+        Save History ✅
+        Query Limit ✅
+        CRON Job ✅
+    Recommendation
+        get min_price, max_price, categories, storage_size ✅
+        get from Redis with price and categories key ✅
+        find components ( Custom Build ) ❌
+        generate documentation for Parts Suggestions ❌
+        store in Redis ✅
+        responde components,total_price,documentation ✅
+Modals ✅
+    Base Schema ✅
+    Per Components Schema With new relatable Fields ✅
+    Model Based on Brand and Compatibility ✅
+Services
+    Ai Chat ✅
+        Custom Prompt ✅
+        Gemini Integration ✅
+    generate docs
+        CPU, brand, integrated 
+        GPU 
+        Ram 
+        Storage
+Utils ✅
+    clear all cache ✅
+    get all data ✅
+    get data as search ✅
+    store in redis the fake data ✅
+
+
+Db 
+find components from db 
+clear db amazon flipkart fields
+
+
+Functions
+
+
+Scraping
+scape price availability starts from amazon flipkart
+
